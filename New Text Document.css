@@ -1,0 +1,80 @@
+/* style.css */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: auto;
+  padding-top: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+}
+
+.event-form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.event-form input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #ff5722;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #e64a19;
+}
+
+.event-list {
+  margin-top: 30px;
+}
+
+.event-card {
+  background: white;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.event-card h3 {
+  margin: 0;
+  color: #333;
+}
+
+.event-card p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.delete-btn {
+  background: crimson;
+  margin-top: 10px;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}

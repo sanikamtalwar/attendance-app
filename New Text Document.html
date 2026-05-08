@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Disaster Alert App</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+<body>
+
+  <div class="background"></div>
+
+  <div class="container">
+
+    <div class="header">
+      <h1><i class="fa-solid fa-triangle-exclamation"></i> Disaster Alert</h1>
+      <p>Real-Time Emergency Monitoring System</p>
+    </div>
+
+    <div class="alert-card danger">
+      <div class="icon">
+        <i class="fa-solid fa-house-flood-water"></i>
+      </div>
+
+      <div class="content">
+        <h2>Flood Warning</h2>
+        <p>Heavy rainfall detected in Chennai Coastal Area.</p>
+      </div>
+
+      <div class="status pulse">
+        HIGH
+      </div>
+    </div>
+
+    <div class="alert-card warning">
+      <div class="icon">
+        <i class="fa-solid fa-fire"></i>
+      </div>
+
+      <div class="content">
+        <h2>Wildfire Alert</h2>
+        <p>Forest fire spreading rapidly near western hills.</p>
+      </div>
+
+      <div class="status orange">
+        MEDIUM
+      </div>
+    </div>
+
+    <div class="alert-card safe">
+      <div class="icon">
+        <i class="fa-solid fa-cloud"></i>
+      </div>
+
+      <div class="content">
+        <h2>Weather Status</h2>
+        <p>No cyclone activity detected currently.</p>
+      </div>
+
+      <div class="status green">
+        SAFE
+      </div>
+    </div>
+
+    <div class="emergency-box">
+      <h2>Emergency Contacts</h2>
+
+      <div class="contacts">
+
+        <div class="contact">
+          <i class="fa-solid fa-phone"></i>
+          <span>Disaster Helpline</span>
+          <strong>108</strong>
+        </div>
+
+        <div class="contact">
+          <i class="fa-solid fa-truck-medical"></i>
+          <span>Ambulance</span>
+          <strong>102</strong>
+        </div>
+
+        <div class="contact">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>Police</span>
+          <strong>100</strong>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
