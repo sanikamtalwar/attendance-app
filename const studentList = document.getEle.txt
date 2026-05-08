@@ -1,0 +1,76 @@
+const studentList = document.getElementById("studentList");
+
+let totalStudents = 0;
+let presentStudents = 0;
+let absentStudents = 0;
+
+function addStudent() {
+  const nameInput = document.getElementById("studentName");
+  const studentName = nameInput.value.trim();
+
+  if (studentName === "") {
+    alert("Please enter student name");
+    return;
+  }
+
+  totalStudents++;
+
+  const row = document.createElement("tr");
+
+  row.innerHTML = `
+    <td>${studentName}</td>
+    <td class="status absent">Absent</td>
+    <td>
+      <button class="action-btn present-btn" onclick="markPresent(this)">
+        Present
+      </button>
+
+      <button class="action-btn absent-btn" onclick="markAbsent(this)">
+        Absent
+      </button>
+    </td>
+  `;
+
+  studentList.appendChild(row);
+
+  absentStudents++;
+  updateCounts();
+
+  nameInput.value = "";
+}
+
+function markPresent(button) {
+  const row = button.parentElement.parentElement;
+  const statusCell = row.querySelector(".status");
+
+  if (!statusCell.classList.contains("present")) {
+    statusCell.textContent = "Present";
+    statusCell.className = "status present";
+
+    presentStudents++;
+    absentStudents--;
+
+    updateCounts();
+  }
+}
+
+function markAbsent(button) {
+  const row = button.parentElement.parentElement;
+  const statusCell = row.querySelector(".status");
+
+  if (!statusCell.classList.contains("absent")) {
+    statusCell.textContent = "Absent";
+    statusCell.className = "status absent";
+
+    presentStudents--;
+    absentStudents++;
+
+    updateCounts();
+  }
+}
+
+function updateCounts() {
+  document.getElementById("totalCount").textContent = totalStudents;
+  document.getElementById("presentCount").textContent = presentStudents;
+  document.getElementById("absentCount").textContent = absentStudents;
+}
